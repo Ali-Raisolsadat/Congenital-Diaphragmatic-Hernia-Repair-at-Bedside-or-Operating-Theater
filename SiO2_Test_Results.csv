@@ -1,0 +1,4 @@
+Variable,OR (Mean +/- SD),Bedside (Mean +/- SD),t-test,p-value (t-test),Mann-Whitney U,p-value (Mann-Whitney U)
+After birth (Before NICU),77.67 +/- 3.64,76.86 +/- 4.41,0.39,0.702,33.5,0.872
+Pre Op (Stable position),86.78 +/- 4.02,84.57 +/- 4.69,0.99,0.34,41.5,0.312
+Post OP (mean),88.11 +/- 3.18,87.14 +/- 4.67,0.47,0.648,38.5,0.487
