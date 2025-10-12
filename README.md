@@ -10,23 +10,28 @@
 **Corrresponding Author**: Seyed Mohammad Ali Raisolsadat
 
 **Contact Information**: 
+- Cellphone Number: +98-9151158808     
+- Telephone number: +98-513-2229094           
+- Fax: +98-513-2250048
+- Email: raisolsadat@iaumshms.ac.ir
+- Postal Address: Arya Hospital, Golestan St., Mashhad. Iran. 
 
-Tel: +98-915-115-8808  
-Telephone: +98-513-222-9094  
-Fax: +98-513-225-0048  
-Postal Address: Arya Hospital, Golestan St., Mashhad, Iran
 
 ---
 
 ## Project Overview
 
-This repository contains script that:
+This repository contains a script that:
 - Computes descriptive statistics (mean, standard deviation) for each group and variable.
-- Performs independent t-tests (Welch's) and Mann-Whitney U tests to assess significance.
-- Supports multiple clinical datasets and time points.
-- Modular and reusable functions suitable for a variety of clinical research datasets.
+- Performs independent t-tests (Welch's) and Mann-Whitney U tests to assess statistical significance.
 
-It also contains table for the descriptive statstics. 
+The script produces the following output CSV files:
+- **SiO2_Test_Results.csv** – Contains summary statistics and significance tests for SpO2 measurements at multiple clinical time points (after birth, pre-operation, post-operation) for OR and Bedside groups.
+- **vent_temp_stability_Test_Results.csv** – Contains descriptive statistics and test results for ventilatory parameters, body temperature changes, operation time, and the number of days in the NICU until patient stability for both groups.
+- **stays_feeding_days_Test_Results.csv** – Summarizes post-operative outcomes, including hospital stay duration and time to start oral feeding, with statistical comparisons between OR and Bedside groups.
+- **PO2_PCo2_Test_Results.csv** – Provides mean ± SD and statistical test results for arterial blood gas measurements (PO2 and PCO2) between OR and Bedside neonates.
+
+---
 
 ## Abstract
 
@@ -56,8 +61,6 @@ Required Python Libraries
 - tabulate
 - IPython.display
 ```
-
----
 
 ### How to Run
 
