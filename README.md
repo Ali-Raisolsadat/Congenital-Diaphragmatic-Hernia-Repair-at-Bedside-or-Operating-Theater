@@ -1,6 +1,5 @@
 ## Congenital diaphragmatic hernia repair at the bedside or operating theater? One institute's experience in the northeast of Iran
 
-
 **Authors**: Ali Khakshour<sup>[1]</sup>, Jamshid Yousefi<sup>[2]</sup>, Ali Raisolsadat<sup>[3]</sup>, Hamed Bayzii<sup>[2]</sup>, Seyed Mohammad Ali Raisolsadat<sup>[4*]</sup>
 
 1. Clinical Research Development Unit, Akbar Hospital, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran
@@ -17,13 +16,28 @@ Telephone: +98-513-222-9094
 Fax: +98-513-225-0048  
 Postal Address: Arya Hospital, Golestan St., Mashhad, Iran
 
+---
 
 ## Project Overview
 
-This repository contains the data analysis and visualization scripts for the study titled:  
-**“Congenital diaphragmatic hernia repair at the bedside or operating theater? One institute's experience in the northeast of Iran.”**
+This repository contains script that:
+- Computes descriptive statistics (mean, standard deviation) for each group and variable.
+- Performs independent t-tests (Welch's) and Mann-Whitney U tests to assess significance.
+- Supports multiple clinical datasets and time points.
+- Modular and reusable functions suitable for a variety of clinical research datasets.
 
-The analysis compares perioperative parameters, physiological stability, and outcomes between bedside and operating-theater repairs in neonates with congenital diaphragmatic hernia (CDH).
+It also contains table for the descriptive statstics. 
+
+## Abstract
+
+**Background**: Neonates with congenital diaphragmatic hernia (CDH), transferring critically ill and unstable patients to and from the operating room carries substantial risk and may contribute to morbidity. This study aimed to evaluate the feasibility, advantages, disadvantages, and short-term outcomes of performing CDH repair within the Neonatal Intensive Care Unit (NICU) instead of the Operating Room (OR).
+
+**Methods**: All neonates diagnosed with CDH were evaluated with all aspects, underwent repair at the bedside in the NICU. Outcomes (2020– 2024) were compared with those who underwent CDH repair in the OR during the three years preceding the program’s implementation (2017–2020).
+
+**Results**: During the six-year study period, 16 neonates with CDH underwent surgical repair: 9 in the OR (2017–2020) and 7 in the NICU (2020–2024). There were no significant differences between demographic characteristics of the two groups and other criteria. Finally, we found significant differences in perioperative body temperature changes and total operative time (including transfer and stabilization time), favoring the NICU group.
+
+**Conclusion**: Bedside surgical repair of CDH in the NICU is both feasible and safe. This approach is particularly beneficial for unstable, critically ill neonates who are at high risk during transport to the OR. With appropriate preparation of a dedicated procedural area and adherence to sterile technique, performing major surgical procedures like CDH repair in the NICU does not increase the risk of infection, may also reduce complications related to patient transfer. 
+Keywords: Congenital Diaphragmatic Hernia, Repair, NICU
 
 ---
 
