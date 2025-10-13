@@ -1,0 +1,2 @@
+Time Point,Pre OP (stable position) Mean,Pre OP (stable position) SD,OR admission (mean) Mean,OR admission (mean) SD,t-test statistic,t-test p-value,t-test significance,Mann-Whitney U,MW p-value,MW significance
+Pre OP vs OR admission,86.78,4.02,79.11,3.55,4.29,0.001,Significant,75.5,0.002,Significant
